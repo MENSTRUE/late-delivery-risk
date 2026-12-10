@@ -1,6 +1,6 @@
-﻿# backend/AGENTS.md - LateDelivery Risk Inference API
+# backend/AGENTS.md — LateDelivery Risk Inference API
 
-- **Status:** Planned (Phase 2 - not yet implemented).
-- **Inference Source of Truth:** Must load `models/champion.joblib` and validate inputs against `models/feature_contract.json`.
-- **Validation Rules:** Reject post-checkout leakage fields with HTTP 422 (`extra="forbid"`), enforce non-negative price/freight/item counts, valid Brazilian UF state codes, and valid `promise_days`.
-- **Testing Gate:** Every route added under `backend/app/api/routes/` requires automated pytest tests in `backend/tests/` verifying single scoring, batch capacity ranking, leakage rejection, and parity with `champion.joblib`.
+- **Status:** Implemented (Phase 2).
+- **Source of Truth:** `app/inference/model_loader.py` loads `models/champion.joblib` and aligns column order directly against `models/feature_contract.json` and `feature_names_in_`.
+- **Leakage Gate:** All request schemas enforce `ConfigDict(extra="forbid")` to reject post-checkout columns (`order_status`, `order_delivered_customer_date`, `review_score`, `payment_value`) with HTTP `422`.
+- **Testing Gate:** Run `.\.venv\Scripts\python.exe -m pytest -v` inside `backend/` after every route, schema, or service change.
