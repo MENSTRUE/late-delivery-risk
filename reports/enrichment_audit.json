@@ -1,0 +1,30 @@
+{
+  "rows": 96470,
+  "missing": {
+    "item_count": 0,
+    "price_total": 0,
+    "freight_total": 0,
+    "seller_count": 0,
+    "product_count": 0,
+    "promise_days": 0,
+    "purchase_hour": 0,
+    "purchase_weekday": 0,
+    "purchase_month": 0,
+    "freight_ratio": 0,
+    "distance_mean": 477,
+    "distance_max": 477,
+    "distance_coverage": 0,
+    "same_state_fraction": 0,
+    "weight_mean": 16,
+    "weight_max": 16,
+    "volume_mean": 16,
+    "volume_max": 16,
+    "category_count": 0,
+    "customer_state": 0,
+    "seller_state": 0,
+    "primary_category": 0,
+    "route_state": 0
+  },
+  "geo_zip_count": 19011,
+  "static_metadata_point_in_time_verified": false
+}

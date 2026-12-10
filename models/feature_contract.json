@@ -1,0 +1,38 @@
+{
+  "features": [
+    "item_count",
+    "price_total",
+    "freight_total",
+    "seller_count",
+    "product_count",
+    "promise_days",
+    "purchase_hour",
+    "purchase_weekday",
+    "purchase_month",
+    "freight_ratio",
+    "customer_state"
+  ],
+  "numeric": [
+    "item_count",
+    "price_total",
+    "freight_total",
+    "seller_count",
+    "product_count",
+    "promise_days",
+    "purchase_hour",
+    "purchase_weekday",
+    "purchase_month",
+    "freight_ratio"
+  ],
+  "categorical": [
+    "customer_state"
+  ],
+  "target": "late",
+  "class_order": [
+    0,
+    1
+  ],
+  "history_required": false,
+  "score_is_not_calibrated_probability": true,
+  "recommended_operational_policy": "Rank orders by risk score and review top-5% or top-10% daily capacity queue rather than relying on a fixed probability threshold under prevalence drift."
+}

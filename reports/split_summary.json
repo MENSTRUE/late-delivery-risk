@@ -1,0 +1,26 @@
+{
+  "validation_start": "2018-02-27 00:00:00",
+  "test_start": "2018-05-30 00:00:00",
+  "embargo_excluded": 5933,
+  "split_sha256": "9caf8ff25d39d5b68afcbb43c1d2c7a6db910bddc9c3b0fff9373ffde5447fbd",
+  "splits": {
+    "train": {
+      "rows": 53033,
+      "positives": 2662,
+      "start": "2016-09-15 12:16:38",
+      "end": "2018-02-23 13:45:55"
+    },
+    "validation": {
+      "rows": 18631,
+      "positives": 1717,
+      "start": "2018-02-27 00:00:02",
+      "end": "2018-05-28 11:02:23"
+    },
+    "test": {
+      "rows": 18873,
+      "positives": 673,
+      "start": "2018-05-30 00:10:55",
+      "end": "2018-08-29 15:00:37"
+    }
+  }
+}

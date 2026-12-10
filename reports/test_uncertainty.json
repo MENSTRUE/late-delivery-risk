@@ -1,0 +1,12 @@
+{
+  "method": "day cluster bootstrap; approximate, fixed model",
+  "replicates": 300,
+  "average_precision_95": [
+    0.06319597355488901,
+    0.08774843056131612
+  ],
+  "roc_auc_95": [
+    0.69036730438988,
+    0.741026452755061
+  ]
+}

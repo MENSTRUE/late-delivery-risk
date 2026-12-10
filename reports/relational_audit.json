@@ -1,0 +1,15 @@
+{
+  "orders_without_customer": 0,
+  "items_without_order": 0,
+  "orders_without_items": 775,
+  "status_counts": {
+    "delivered": 96478,
+    "shipped": 1107,
+    "canceled": 625,
+    "unavailable": 609,
+    "invoiced": 314,
+    "processing": 301,
+    "created": 5,
+    "approved": 2
+  }
+}

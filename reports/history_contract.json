@@ -1,0 +1,18 @@
+{
+  "strict_event_before_purchase": true,
+  "prior_rate": 0.07,
+  "prior_strength": 20,
+  "mode": "online replay; historical outcomes available at serving time assumed",
+  "workload": "eligible delivered-order cohort only",
+  "features": [
+    "seller_hist_count",
+    "seller_hist_late_rate",
+    "route_hist_count",
+    "route_hist_late_rate",
+    "category_hist_count",
+    "category_hist_late_rate",
+    "region_hist_count",
+    "region_hist_late_rate",
+    "seller_prior_7d_orders"
+  ]
+}
