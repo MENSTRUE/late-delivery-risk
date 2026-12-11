@@ -1,6 +1,9 @@
-# backend/AGENTS.md — LateDelivery Risk Inference API
+# backend/AGENTS.md — LateDelivery Risk Inference API Rules
 
-- **Status:** Implemented (Phase 2).
-- **Source of Truth:** `app/inference/model_loader.py` loads `models/champion.joblib` and aligns column order directly against `models/feature_contract.json` and `feature_names_in_`.
-- **Leakage Gate:** All request schemas enforce `ConfigDict(extra="forbid")` to reject post-checkout columns (`order_status`, `order_delivered_customer_date`, `review_score`, `payment_value`) with HTTP `422`.
-- **Testing Gate:** Run `.\.venv\Scripts\python.exe -m pytest -v` inside `backend/` after every route, schema, or service change.
+Melengkapi [Root AGENTS.md](../AGENTS.md) khusus untuk layanan FastAPI pada `backend/`.
+
+- **Status:** Terimplementasi & Terverifikasi (`8/8 pytest` lulus pada Python `3.11.9` Windows dengan `scikit-learn==1.6.1` dan `scipy==1.17.1`).
+- **Source of Truth Inferensi:** `app/inference/model_loader.py` memuat `models/champion.joblib` dan menyelaraskan urutan kolom terhadap `models/feature_contract.json` (`11` fitur).
+- **Kontrak Anti-Leakage:** Semua request schema (`CheckoutOrderRequest`, `TriageBatchRequest`) wajib memakai `ConfigDict(extra="forbid")` untuk menolak field pasca-checkout dengan HTTP `422`. Validasi 27 kode UF Brasil (`VALID_UF_CODES`) wajib dipertahankan.
+- **Pin Dependensi Windows:** Jangan menaikkan `scikit-learn` ke `1.9.x` (memicu `AttributeError: _RemainderColsList`) atau menurunkan `scipy` ke `1.15.x` (memicu `DLL load failed` pada `_ufuncs` di Windows).
+- **Gerbang Pengujian:** Setiap perubahan kode wajib lulus `.\.venv\Scripts\python.exe -m pytest -v` di `backend/`.
